@@ -1,0 +1,1 @@
+Je hebt een code/design review gedaan, issues aangemaakt en de feedback verwerkt
